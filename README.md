@@ -27,6 +27,7 @@ Las capturas de este documento usan datos ficticios (ver [Capturas](#capturas)).
 - [Pruebas](#pruebas)
 - [Capturas](#capturas)
 - [Datos](#datos)
+- [Caso de estudio](#caso-de-estudio)
 - [Licencia](#licencia)
 
 ## Cómo funciona
@@ -197,6 +198,10 @@ Los movimientos, escaneos y reportes viven en la hoja y en el Drive de quien la 
 
 > [!WARNING]
 > Los escaneos de planillas firmadas llevan nombres y firmas: no deben subirse aquí.
+
+## Caso de estudio
+
+El problema, las decisiones, los resultados y los límites de este proyecto están explicados en [su caso de estudio](https://yersongallardo.com/proyectos/control-papel-bond/), en mi sitio [yersongallardo.com](https://yersongallardo.com/).
 
 ## Licencia
 
