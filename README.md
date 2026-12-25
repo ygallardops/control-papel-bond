@@ -23,6 +23,7 @@ Las capturas de este documento usan datos ficticios (ver [Capturas](#capturas)).
 - [Hojas](#hojas)
 - [Instalación](#instalación)
 - [Uso](#uso)
+- [Arquitectura](#arquitectura)
 - [Estructura](#estructura)
 - [Pruebas](#pruebas)
 - [Capturas](#capturas)
@@ -148,6 +149,17 @@ Todo se hace desde el menú <kbd>Papel Bond</kbd> de la hoja:
 
 > [!TIP]
 > Los errores se corrigen editando la hoja Movimientos; el Resumen se actualiza después de cada edición.
+
+## Arquitectura
+
+[![Ventanas de registro, script, hoja de cálculo y Google Drive](docs/arquitectura/1-uso.png)](docs/arquitectura/1-uso.png)
+
+| Diagrama | Qué responde |
+| --- | --- |
+| [Uso](docs/arquitectura/1-uso.png) | Qué partes tiene y qué ocurre al usarla (C4, contenedores) |
+| [Desarrollo y publicación](docs/arquitectura/2-publicacion.png) | Cómo llega un cambio a la hoja en uso |
+
+Se editan en [`arquitectura.drawio`](docs/arquitectura/arquitectura.drawio), una página por diagrama; al cambiar uno, se vuelve a exportar su imagen.
 
 ## Estructura
 
